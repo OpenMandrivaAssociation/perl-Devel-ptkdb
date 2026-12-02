@@ -2,12 +2,12 @@
 
 Name:		perl-%{realname}
 Version:    1.1091
-Release:    6
+Release:    7
 License:	GPL or Artistic
 Group:		Development/Perl
 Summary:    Perl debugger using a Tk GUI
 Source0:    Devel-ptkdb-1.1091.tar.gz
-Url:		https://search.cpan.org/dist/%{realname}
+Url:		https://metacpan.org/dist/Devel-ptkdb
 BuildRequires:	make
 BuildRequires: perl-devel
 BuildArch: noarch
